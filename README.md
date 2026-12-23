@@ -12,7 +12,8 @@ Le premier jeu de la liste est affiché en grand.
 ## Jeux
 
 - [L'épreuve du lieu perdu](https://dombrybaptiste.github.io/poke-lieu-perdu/) ([code](https://github.com/DombryBaptiste/poke-lieu-perdu))
+- [Qui a crié ?](https://dombrybaptiste.github.io/poke-cris/) ([code](https://github.com/DombryBaptiste/poke-cris))
 
 ## Sources
 
-Les images du jeu viennent de [Poképédia](https://www.pokepedia.fr/). Pokémon et ses images appartiennent à Nintendo, Creatures Inc. et GAME FREAK. Projet de fan non officiel.
+Les images de L'épreuve du lieu perdu viennent de [Poképédia](https://www.pokepedia.fr/), celles de Qui a crié ? de [PokéAPI](https://github.com/PokeAPI). Pokémon et ses images appartiennent à Nintendo, Creatures Inc. et GAME FREAK. Projet de fan non officiel.
