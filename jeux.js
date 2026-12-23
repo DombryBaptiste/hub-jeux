@@ -8,4 +8,11 @@ window.JEUX = [
     image: "images/lieu-perdu.jpg",
     lien: "https://dombrybaptiste.github.io/poke-lieu-perdu/",
   },
+  {
+    nom: "Qui a crié ?",
+    texte: "Écoute le cri et retrouve le bon Pokémon parmi d'autres qui crient un peu comme lui.",
+    infos: ["Pokémon", "Quiz audio", "1 joueur"],
+    image: "images/poke-cris.jpg",
+    lien: "https://dombrybaptiste.github.io/poke-cris/",
+  },
 ];
