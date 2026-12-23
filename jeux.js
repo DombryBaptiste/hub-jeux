@@ -3,7 +3,7 @@
 window.JEUX = [
   {
     nom: "L'épreuve du lieu perdu",
-    texte: "Une photo zoomée de Sinnoh, une carte, un seul clic. Sauras-tu retrouver où elle a été prise ?",
+    texte: "Choisis ta région, observe la photo zoomée et retrouve sur la carte où elle a été prise.",
     infos: ["Pokémon", "Géographie", "1 joueur"],
     image: "images/lieu-perdu.jpg",
     lien: "https://dombrybaptiste.github.io/poke-lieu-perdu/",

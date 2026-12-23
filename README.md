@@ -15,4 +15,4 @@ Le premier jeu de la liste est affiché en grand.
 
 ## Sources
 
-La carte de Sinnoh vient de [Poképédia](https://www.pokepedia.fr/Sinnoh). Pokémon et ses images appartiennent à Nintendo, Creatures Inc. et GAME FREAK. Projet de fan non officiel.
+Les images du jeu viennent de [Poképédia](https://www.pokepedia.fr/). Pokémon et ses images appartiennent à Nintendo, Creatures Inc. et GAME FREAK. Projet de fan non officiel.
